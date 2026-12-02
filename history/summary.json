@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 2307,
-    "timeDay": 1654,
-    "timeWeek": 2180,
-    "timeMonth": 2153,
-    "timeYear": 2309,
+    "time": 2305,
+    "timeDay": 1547,
+    "timeWeek": 2156,
+    "timeMonth": 2147,
+    "timeYear": 2305,
     "dailyMinutesDown": {
       "2025-12-22": 34,
       "2026-01-05": 88,
@@ -31,15 +31,13 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.93%",
+    "uptimeYear": "100.00%",
     "time": 1040,
-    "timeDay": 986,
-    "timeWeek": 1037,
-    "timeMonth": 980,
-    "timeYear": 1000,
-    "dailyMinutesDown": {
-      "2025-12-02": 345
-    }
+    "timeDay": 1289,
+    "timeWeek": 1052,
+    "timeMonth": 995,
+    "timeYear": 957,
+    "dailyMinutesDown": {}
   },
   {
     "name": "EPOS Servers Monitoring Zabbix",
@@ -52,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 450,
-    "timeDay": 617,
-    "timeWeek": 677,
-    "timeMonth": 673,
-    "timeYear": 466,
+    "time": 451,
+    "timeDay": 569,
+    "timeWeek": 656,
+    "timeMonth": 664,
+    "timeYear": 467,
     "dailyMinutesDown": {}
   }
 ]
